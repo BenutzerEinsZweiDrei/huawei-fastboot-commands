@@ -1,6 +1,6 @@
 # huawei-fastboot-commands
 
-´´´
+```
 fastboot fastboot
 fastboot flash slock
 fastboot flash boot
